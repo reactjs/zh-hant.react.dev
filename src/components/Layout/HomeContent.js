@@ -264,7 +264,11 @@ export function HomeContent() {
                 color="gray"
                 icon="framework"
                 href="/learn/creating-a-react-app">
+<<<<<<< HEAD
                 開始使用框架
+=======
+                Get started with a framework
+>>>>>>> 15653c0f9b95d6c4845e614e5bcc94c7ee2128f6
               </CTA>
             </div>
           </Center>
