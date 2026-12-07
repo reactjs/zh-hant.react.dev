@@ -227,7 +227,11 @@ function Form() {
 }
 ```
 
+<<<<<<< HEAD
 然而，你需要 Effect 來 *處理* 與外部系統的同步。
+=======
+However, you *do* need Effects to synchronize with external systems.
+>>>>>>> db4c455c987537e4f28a0ac10aa79f81e7756f05
 
 <LearnMore path="/learn/you-might-not-need-an-effect">
 
